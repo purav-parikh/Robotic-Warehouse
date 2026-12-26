@@ -2,6 +2,14 @@
 
 A Python order-processing demo for a Quanser QArm and a servo-driven gripper. A barcode identifies products, each product selects a sequence of joint commands, and the checkout routine calculates tax and records the order.
 
+## Hardware trials
+
+[Watch the QArm test video and explore the mechanism](https://purav-parikh.github.io/puravparikhh.github.io/gripper.html#lab) · 1 min 10 sec
+
+<img src="https://purav-parikh.github.io/puravparikhh.github.io/grip.jpg" width="45%" alt="Gripper closing on a die"> <img src="https://purav-parikh.github.io/puravparikhh.github.io/sponge.jpg" width="45%" alt="QArm gripping a sponge">
+
+These photos and the video show earlier lab trials. The Python demo below simulates the order workflow.
+
 ## Try a simulated order
 
 Run `python warehouse.py` with Python 3.11+ from a writable checkout. The default demo uses the standard library to mock the arm and skip physical delays. No hardware or account is required.
