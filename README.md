@@ -4,7 +4,7 @@ A Python order-processing demo for a Quanser QArm and a servo-driven gripper. A 
 
 ## Hardware trials
 
-[Watch the QArm test video and explore the mechanism](https://purav-parikh.github.io/puravparikhh.github.io/gripper.html#lab) · 1 min 10 sec
+[Explore the QArm gripper](https://purav-parikh-1p13.vercel.app/) · [Watch the 70-second lab test](https://purav-parikh-1p13.vercel.app/#testing)
 
 <img src="https://purav-parikh.github.io/puravparikhh.github.io/grip.jpg" width="45%" alt="Gripper closing on a die"> <img src="https://purav-parikh.github.io/puravparikhh.github.io/sponge.jpg" width="45%" alt="QArm gripping a sponge">
 
